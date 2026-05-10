@@ -1,0 +1,8 @@
+ul li {
+    color: green;
+}
+/* decendant selector by class */
+.abc a{
+    color: brown;
+}
+/* anchor element default color is blue */

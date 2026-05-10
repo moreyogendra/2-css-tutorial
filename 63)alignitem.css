@@ -1,0 +1,59 @@
+#a{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.p{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+}
+#b{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.q{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+}
+#c{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+.r{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+}
+#d{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: baseline;
+}
+.s{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+}
+*{
+    margin: 2px;
+}

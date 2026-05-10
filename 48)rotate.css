@@ -1,0 +1,16 @@
+#a{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 50px;
+    background-color: blue;
+    transform: rotate(50deg);
+}
+#b{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 50px;
+    background-color: blue;
+    transform: rotate(-50deg);
+}

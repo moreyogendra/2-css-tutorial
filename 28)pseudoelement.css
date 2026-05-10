@@ -1,0 +1,12 @@
+h1::first-letter{
+    background-color: brown;
+    color: blue;
+}
+h2::first-line{
+    background-color: chartreuse;
+    color: coral;
+}
+p::selection{
+    background-color: aqua;
+    color: crimson;
+}

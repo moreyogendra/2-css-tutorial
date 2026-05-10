@@ -1,0 +1,15 @@
+div{
+    color: red;
+}
+h1 {
+    color: blue;
+}
+h2 button{
+    color: inherit;
+}
+h2 input{
+    color: inherit;
+}
+h2 {
+    color: blue;
+}

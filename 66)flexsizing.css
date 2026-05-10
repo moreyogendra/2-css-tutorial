@@ -1,0 +1,18 @@
+#a{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+}
+.q{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+}
+.r{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    flex: 100px;
+}

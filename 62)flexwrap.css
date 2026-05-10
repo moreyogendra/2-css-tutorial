@@ -1,0 +1,32 @@
+#a{
+    height: 400px;
+    width: 300px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+}
+#b{
+    height: 400px;
+    width: 300px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+#c{
+    height: 400px;
+    width: 300px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap-reverse;
+}
+div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+}

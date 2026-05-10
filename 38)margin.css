@@ -1,0 +1,18 @@
+#x{
+    margin-left: 50px;
+    margin-right: 60px;
+    margin-top: 70px;
+    margin-bottom: 80px;
+}
+#a{
+    margin: 50px;
+}
+#b{
+    margin: 40px 60px;
+}
+#c{
+    margin: 20px 30px 40px;
+}
+#d{
+    margin: 20px 30px 40px 50px;
+}

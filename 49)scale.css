@@ -1,0 +1,41 @@
+#a{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin: 50px;
+    background-color: blue;
+    transform: scale(0.5);
+}
+#b{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin: 50px;
+    background-color: blue;
+    transform: scaleX(1.2);
+}
+#c{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin: 50px;
+    background-color: blue;
+    transform: scaleY(0.8);
+}
+#d{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin: 50px;
+    background-color: blue;
+    transform: scaleX(1.5);
+    transform: scaleY(0.7);
+}
+#e{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin: 50px;
+    background-color: blue;
+    transform: scale(1.1,0.8);
+}

@@ -1,0 +1,16 @@
+h3:hover {
+    background-color: brown;
+    color: blue;
+}
+h2:active{
+    background-color: brown;
+    color: blueviolet;
+}
+input[type="radio"]:checked+label{
+    color: red;
+    font-weight: bold;
+}
+div:nth-of-type(2n){
+    background-color: brown;
+    color: blue;
+}

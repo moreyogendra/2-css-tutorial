@@ -1,0 +1,14 @@
+#a{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    transform: skew(45deg);
+    margin: 100px;
+}
+#b{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    transform: rotate(50deg) translate(30px,50px) skew(20deg);
+    margin: 100px;
+}

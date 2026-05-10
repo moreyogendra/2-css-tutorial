@@ -1,0 +1,30 @@
+#a{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-image: url(img/images\ \(1\).jpeg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+#b{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-image: url(img/images\ \(2\).jpeg);
+    background-size: cover;
+}
+#c{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-image: url(img/images\ \(3\).jpeg);
+    background-size: 200px 200px;
+}
+#d{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-image: url(img/images\ \(4\).jpeg);
+    background-size: auto;
+    background-size: 200px 200px;
+}

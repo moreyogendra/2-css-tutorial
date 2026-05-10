@@ -1,0 +1,13 @@
+#a{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    transform: translate(50px, 30px);
+}
+#b{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    transform: translateX(80px);
+    transform: translateY(60px);
+}

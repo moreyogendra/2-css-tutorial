@@ -1,0 +1,14 @@
+h1{
+    border-width: 5px;
+    border-style: dashed;
+    border-color: red;
+}
+div{
+    border: 10px solid blue;
+}
+h2{
+    border-left: 10px solid red;
+    border-right: 10px solid blue;
+    border-top: 10px solid black;
+    border-bottom: 10px solid yellow;
+}
